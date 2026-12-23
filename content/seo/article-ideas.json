@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": 1,
-    "updatedAt": "2026-08-10",
+    "updatedAt": "2026-12-23",
     "site": "https://zerodesign-works.jp",
     "description": "ZEROデザインのSEO記事ネタ管理ファイル。新規記事・リライト候補を一元管理します。運用ルールは同ディレクトリの README.md を参照。",
     "statuses": {
@@ -1796,6 +1796,58 @@
       "publishedAt": null,
       "url": "/column/new-store-product-crowdfunding",
       "notes": "【カニバリ回避】ご提案の『創業時にクラファンを活用するメリット』は既存4本と重なるため、新規ではなくハブ整理で対応。"
+    },
+    {
+      "id": "IDEA-034",
+      "title": "クラウドファンディングのライブ配信がもたらす3つのよさ｜支援者との対話と最終日の一体感（小谷寺の事例）",
+      "mainKeyword": "クラウドファンディング ライブ配信",
+      "relatedKeywords": [
+        "クラファン ライブ配信 メリット",
+        "クラファン 最終日 ライブ",
+        "クラウドファンディング YouTubeライブ",
+        "クラファン 生配信"
+      ],
+      "categories": [
+        "youtube",
+        "crowdfunding",
+        "promotion"
+      ],
+      "searchIntent": "クラファン期間中にライブ配信をやるべきか、やるとどんなよさがあるのかを知りたい。進め方・準備・注意点も知りたい。",
+      "targetReader": "クラファンの起案者・準備中の人。寺社・地域団体・個人事業主",
+      "purpose": "投稿・動画とは違うライブ配信の価値（対話・最終日の一体感）を、実例で伝え、台本づくりや進行役の相談につなげる",
+      "serviceRelevance": "クラファン伴走支援・SNS動画支援の延長として、ライブ配信の台本・進行・告知設計を提案できる",
+      "inquiryPotential": 4,
+      "seoPotential": 3,
+      "competition": 3,
+      "priorityScore": 23,
+      "priority": 0,
+      "outline": [
+        "結論：ライブ配信のよさは、一方的な発信では生まれない対話と一体感",
+        "一方的な発信とライブ配信の違い",
+        "よさ①：支援者とリアルタイムで対話できる（小谷寺 1週間前ライブ）",
+        "よさ②：最終日に締切の瞬間まで一緒に見守る一体感（小谷寺 最終日ライブ・動画埋め込み）",
+        "よさ③：起案者の人柄と本気がその場で伝わる",
+        "ライブ配信を成功させる準備（予約枠・告知・台本・役割・機材）",
+        "注意点（負担・お願いのしすぎ・プライバシー・効果は約束できない）",
+        "FAQ・まとめ"
+      ],
+      "relatedExistingPosts": [
+        "/column/crowdfunding-youtube-long-video",
+        "/column/pre-launch-sns",
+        "/column/readyfor-temple-crowdfunding",
+        "/news/odaniji-readyfor-1213man"
+      ],
+      "internalLinkCandidates": [
+        "/sns-ai-video",
+        "/crowdfunding",
+        "/contact"
+      ],
+      "ctaCandidate": "ライブ配信の台本・進行のご相談から無料相談（/contact）",
+      "status": "published",
+      "plannedPublishDate": "2026-12-23",
+      "publishedAt": "2026-12-23",
+      "url": "/column/crowdfunding-live-streaming",
+      "notes": "【カニバリ回避】YouTubeロング動画の記事（編集動画の効果）とは検索意図が違う（リアルタイムの対話・最終日の一体感）。小谷寺の最終日ライブ（2026-12-18）の動画を埋め込み。成果への因果は書かない方針。"
     }
   ],
   "searchConsole": {
