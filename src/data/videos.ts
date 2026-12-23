@@ -100,6 +100,24 @@ export const videos: Video[] = [
     category: "プロモーション動画",
     client: "タンデムデザイン様",
   },
+  {
+    id: "promo-kodaniji-buzai-kanjin",
+    title: "小谷寺様　部材勧進とは？5分でアニメ解説",
+    youtubeUrl: "https://www.youtube.com/watch?v=BQ9YthjYPS8",
+    category: "プロモーション動画",
+    client: "小谷寺様",
+    description:
+      "お寺の柱や天井に名前を残す「部材勧進」を、小谷寺のキャラクターが5分でわかりやすく解説するアニメ。本堂再建クラウドファンディングのPR動画です。",
+  },
+  {
+    id: "promo-kodaniji-saiken-kiseki",
+    title: "小谷寺様　檀家ゼロ、倒壊寸前。本堂再建の軌跡（3分）",
+    youtubeUrl: "https://www.youtube.com/watch?v=0XjZQnjkl0s",
+    category: "プロモーション動画",
+    client: "小谷寺様",
+    description:
+      "檀家ゼロ・築300年・倒壊寸前の小谷寺が、本堂を建て直すまでの軌跡を3分にまとめた動画です。",
+  },
 
   {
     id: "self-pr-bodyfight-uchiyama",
