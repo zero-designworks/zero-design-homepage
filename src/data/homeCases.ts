@@ -18,8 +18,28 @@ export type HomeCase = {
 
 export const homeCases: HomeCase[] = [
   {
+    id: "kodaniji-2",
+    title: "小谷寺 本堂再建プロジェクト［第2回・READYFOR］",
+    subtitle: "戦国武将が繋いだ祈りのご本尊を、未来へつなぐクラウドファンディング",
+    image: "/images/works/cf-kodaniji-2.jpg",
+    overview:
+      "第1回に続く2回目の本堂再建。部材勧進（お名前を柱に納める支援）など、複雑な想いを分かりやすく伝え、企画・リターン設計・SNS集客・広報までを一貫して担当しました。READYFORの寺社クラファン約530件の中で上位1割ほど、滋賀県の寺社では2つの大手サイトで最も高い金額です。",
+    supports: [
+      "クラウドファンディング企画",
+      "リターン企画・設計",
+      "SNS運用・SNS集客",
+      "AI動画企画・制作",
+      "広報・PR支援",
+      "情報発信戦略",
+    ],
+    deliverables: ["部材勧進のアニメ解説動画", "本堂再建の軌跡動画"],
+    result: "目標1,000万円 → 1,213万円を達成（支援者257人）",
+    href: "/news/odaniji-readyfor-1213man",
+    projectUrl: "https://readyfor.jp/projects/odaniji", // READYFOR 小谷寺（第2回）
+  },
+  {
     id: "kodaniji",
-    title: "小谷寺 本堂再建プロジェクト",
+    title: "小谷寺 本堂再建プロジェクト［第1回・CAMPFIRE］",
     subtitle: "歴史・文化財を未来へつなぐクラウドファンディング",
     image: "/images/works/cf-kodaniji.webp",
     overview:
@@ -33,7 +53,7 @@ export const homeCases: HomeCase[] = [
       "情報発信戦略",
     ],
     deliverables: ["AIアニメ動画", "住職インタビュー動画", "歴史PR動画", "リターン紹介動画", "チラシ"],
-    result: "CAMPFIRE：目標500万円 → 約736万円（支援者388人）／READYFOR：1,213万円（支援者257人）を達成",
+    result: "目標500万円 → 約736万円を達成（支援者388人）",
     href: "/column/shrine-temple-crowdfunding-cases",
     projectUrl: crowdfundingProjects[0].href, // CAMPFIRE 小谷寺
   },
