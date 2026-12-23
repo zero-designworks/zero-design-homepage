@@ -286,6 +286,21 @@ export const steps = [
   },
 ];
 
+/** 小谷寺 READYFOR の実績（企画からSNS集客まで担当）。数字はREADYFORのプロジェクトページ表示（2026-12-23確認） */
+export const readyforResult = {
+  eyebrow: "READYFOR｜2026年12月18日 募集終了",
+  headline:
+    "小谷寺の1,213万円は、READYFORの寺社のクラウドファンディング約530件の中で上位1割ほどで、滋賀県の寺社では2つの大手サイトで最も高い金額です。",
+  figures: [
+    { value: "1,213万円", label: "支援総額" },
+    { value: "257名", label: "支援者数" },
+    { value: "121%", label: "達成率（目標1,000万円）" },
+  ],
+  scope: "企画からSNS集客まで、すべてZEROデザインが担当しました。",
+  url: "https://readyfor.jp/projects/odaniji",
+  linkLabel: "READYFORのプロジェクトページを見る",
+} as const;
+
 /** 実績の数字 */
 export const stats = [
   { value: "736万円", label: "歴史クラファン 支援総額" },

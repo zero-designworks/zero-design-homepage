@@ -18,6 +18,7 @@ import {
   storyboard,
   steps,
   stats,
+  readyforResult,
   lifeDramaFaqs,
   type LpVideo,
 } from "@/data/lifeDrama";
@@ -313,7 +314,32 @@ export default function LifeDramaPage() {
           </div>
 
           <Reveal>
-            <dl className="mt-12 grid gap-4 rounded-brand border border-sumi/10 bg-kinari/50 p-6 sm:grid-cols-2 lg:grid-cols-4 md:p-8">
+            <div className="mt-12 rounded-brand bg-sumi px-6 py-8 text-kinari md:px-10 md:py-10">
+              <p className="text-xs font-semibold tracking-widest text-kin">{readyforResult.eyebrow}</p>
+              <p className="mt-3 font-serif text-lg leading-relaxed text-white md:text-xl">{readyforResult.headline}</p>
+              <dl className="mt-7 grid grid-cols-3 gap-3 text-center">
+                {readyforResult.figures.map((f) => (
+                  <div key={f.label} className="rounded-brand bg-white/5 px-2 py-4 ring-1 ring-white/10">
+                    <dd className="font-serif text-xl font-semibold text-kin-light sm:text-3xl md:text-4xl">{f.value}</dd>
+                    <dt className="mt-1.5 text-[11px] leading-relaxed text-kinari/75 md:text-xs">{f.label}</dt>
+                  </div>
+                ))}
+              </dl>
+              <p className="mt-6 text-sm leading-relaxed text-kinari/90 md:text-base">{readyforResult.scope}</p>
+              <a
+                href={readyforResult.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group mt-4 inline-flex items-center gap-2 text-sm font-semibold text-kin-light"
+              >
+                {readyforResult.linkLabel}
+                <Arrow />
+              </a>
+            </div>
+          </Reveal>
+
+          <Reveal>
+            <dl className="mt-6 grid gap-4 rounded-brand border border-sumi/10 bg-kinari/50 p-6 sm:grid-cols-2 lg:grid-cols-4 md:p-8">
               {stats.map((s) => (
                 <div key={s.label} className="text-center">
                   <dd className="font-serif text-3xl font-semibold text-aka md:text-4xl">{s.value}</dd>
@@ -322,7 +348,7 @@ export default function LifeDramaPage() {
               ))}
             </dl>
             <p className="mt-3 text-center text-xs text-sumi-soft/70">
-              滋賀・小谷寺 本堂再建クラウドファンディング（CAMPFIRE）の実績。
+              上の数字（約20本を除く）は、滋賀・小谷寺 本堂再建クラウドファンディング（CAMPFIRE）の実績です。
             </p>
           </Reveal>
         </div>

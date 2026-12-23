@@ -6598,6 +6598,92 @@ export const posts: Post[] = [
       { label: "制作実績を見る", href: "/works" },
     ],
   },
+  {
+    slug: "odaniji-readyfor-1213man",
+    category: "news",
+    categories: ["readyfor", "shrine-temple", "works-category"],
+    tags: ["case-study", "nagahama"],
+    title:
+      "小谷寺のクラウドファンディング（READYFOR）が1,213万円で終了｜企画からSNS集客まで担当",
+    seoTitle: "小谷寺のREADYFORが1,213万円で終了｜寺社クラファン上位1割の実績",
+    publishedAt: "2026-12-23",
+    excerpt:
+      "滋賀県長浜市・小谷寺の本堂再建プロジェクト（READYFOR）が2026年12月18日に募集を終了し、1,213万円・257名のご支援をいただきました。READYFORの寺社クラファン約530件の中で上位1割ほどの金額です。企画からSNS集客までをZEROデザインが担当しました。",
+    eyecatch: "/images/posts/odaniji-readyfor-hero.jpg",
+    blocks: [
+      {
+        type: "p",
+        text: "滋賀県長浜市・小谷寺の本堂再建プロジェクト（READYFOR）が、2026年12月18日に募集を終了しました。最終的に**1,213万円（支援者257名）**のご支援をいただきました。目標1,000万円に対して、達成率は121%です。ZEROデザインは、**企画からSNS集客まで**を担当しました。応援してくださったすべての方に、心より御礼申し上げます。",
+      },
+
+      { type: "toc", title: "この記事の目次" },
+      {
+        type: "callout",
+        label: "最終結果",
+        text: "支援総額 1,213万円／支援者 257名／目標 1,000万円（達成率121%）",
+      },
+
+      { type: "h", text: "寺社のクラウドファンディングの中での位置づけ" },
+      {
+        type: "p",
+        text: "小谷寺の1,213万円は、READYFORの寺社のクラウドファンディング約530件の中で上位1割ほどで、滋賀県の寺社では2つの大手サイトで最も高い金額です。",
+      },
+      {
+        type: "p",
+        text: "檀家に頼れず、知名度もゼロに近いところから始めたお寺が、歴史と想いを丁寧に伝えることで、全国の方に支えていただけました。",
+      },
+
+      { type: "h", text: "ZEROデザインが担当したこと" },
+      {
+        type: "ul",
+        items: [
+          "クラウドファンディングの企画・ストーリー設計",
+          "プロジェクトページの制作",
+          "リターンの企画・設計",
+          "動画（AIアニメ・インタビューなど）の企画・制作",
+          "SNS運用・SNS集客",
+          "広報・PR支援",
+        ],
+      },
+      {
+        type: "p",
+        text: "ページを公開して終わりにせず、公開前から終了日まで、SNSでの発信と広報を切らさず続けたことが、支援の広がりにつながりました。",
+      },
+
+      { type: "h", text: "2回のクラウドファンディング" },
+      {
+        type: "p",
+        text: "小谷寺では、1回目のCAMPFIREで約736万円（支援者388人）、今回のREADYFORで1,213万円と、2回のクラウドファンディングで本堂再建への支援を集めてきました。",
+      },
+      {
+        type: "p",
+        text: "寺社のクラウドファンディングは、サイトの選び方から、ページ・動画・SNS発信の設計まで、進め方で結果が大きく変わります。お寺や神社、地域の歴史を未来へつなぐ挑戦をお考えの方は、お気軽にご相談ください。",
+      },
+      {
+        type: "cta",
+        text: "寺社・歴史・地域のクラウドファンディングのご相談は、初回60分無料です。",
+        label: "無料相談を申し込む",
+        href: "/contact",
+      },
+    ],
+    externalLinks: [
+      {
+        label: "READYFOR「小谷寺｜数百年先まで誇れる姿へ。皆さんと共に欅で妥協なき本堂再建を」",
+        href: "https://readyfor.jp/projects/odaniji",
+      },
+    ],
+    relatedPages: [
+      {
+        label: "お役立ちコラム：Readyforはお寺のクラウドファンディングと相性がいい",
+        href: "/column/readyfor-temple-crowdfunding",
+      },
+      {
+        label: "神社仏閣のクラウドファンディング成功事例",
+        href: "/column/shrine-temple-crowdfunding-cases",
+      },
+      { label: "制作実績", href: "/works" },
+    ],
+  },
 ];
 
 // ---- ヘルパー ----

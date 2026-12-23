@@ -33,7 +33,7 @@ export const homeCases: HomeCase[] = [
       "情報発信戦略",
     ],
     deliverables: ["AIアニメ動画", "住職インタビュー動画", "歴史PR動画", "リターン紹介動画", "チラシ"],
-    result: "目標500万円 → 約736万円を達成（支援者388人）",
+    result: "CAMPFIRE：目標500万円 → 約736万円（支援者388人）／READYFOR：1,213万円（支援者257人）を達成",
     href: "/column/shrine-temple-crowdfunding-cases",
     projectUrl: crowdfundingProjects[0].href, // CAMPFIRE 小谷寺
   },
