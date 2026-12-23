@@ -24,7 +24,7 @@ export const works: Work[] = [
       "第1回に続く2回目の本堂再建クラウドファンディング。戦国武将が繋いできた祈りのご本尊を未来へ、という想いを、企画からSNS集客まで一貫して支援しました。",
     result:
       "支援総額 1,213万円（支援者257名・目標1,000万円・達成率121%）。READYFORの寺社クラファン約530件の中で上位1割ほど、滋賀県の寺社では2つの大手サイトで最も高い金額です。",
-    href: "https://readyfor.jp/projects/odaniji",
+    href: crowdfundingProjects[2].href,
     image: "/images/works/cf-kodaniji-2.jpg",
   },
   {

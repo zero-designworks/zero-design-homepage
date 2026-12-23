@@ -30,4 +30,9 @@ export const crowdfundingProjects = [
     href: "https://camp-fire.jp/projects/960446/preview?token=3bmbe9h1",
     result: "",
   },
+  {
+    title: "小谷寺 本堂再建プロジェクト［第2回・READYFOR］",
+    href: "https://readyfor.jp/projects/odaniji",
+    result: "支援総額 1,213万円（支援者257名）を達成",
+  },
 ];

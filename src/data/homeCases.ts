@@ -35,7 +35,7 @@ export const homeCases: HomeCase[] = [
     deliverables: ["部材勧進のアニメ解説動画", "本堂再建の軌跡動画"],
     result: "目標1,000万円 → 1,213万円を達成（支援者257人）",
     href: "/news/odaniji-readyfor-1213man",
-    projectUrl: "https://readyfor.jp/projects/odaniji", // READYFOR 小谷寺（第2回）
+    projectUrl: crowdfundingProjects[2].href, // READYFOR 小谷寺（第2回）
   },
   {
     id: "kodaniji",

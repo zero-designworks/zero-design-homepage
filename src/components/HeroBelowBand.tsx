@@ -2,14 +2,23 @@ import Link from "next/link";
 import { Arrow } from "@/components/Button";
 import { Reveal } from "@/components/Reveal";
 import { LatestNewsTicker } from "@/components/LatestNewsTicker";
+import { crowdfundingProjects } from "@/data/socialLinks";
 
 // ファーストビューから移設した信頼情報。
 // （CAMPFIREパートナー等は、ここで自然に紹介します）
 const trustPoints = [
   { label: "CAMPFIRE公式パートナー", note: "クラウドファンディング・キュレーター" },
-  { label: "支援総額 736万円 達成", note: "小谷寺 本堂再建プロジェクト" },
   { label: "全国どこからでも対応", note: "撮影なし・オンライン完結" },
 ];
+
+// 支援実績（第2回・READYFORの結果）。数字はREADYFORのプロジェクトページ表示（2026-12-23確認）
+const headlineResult = {
+  eyebrow: "支援実績｜READYFOR 第2回",
+  value: "1,213万円",
+  label: "支援総額を達成（支援者257名・目標1,000万円）",
+  project: "小谷寺 本堂再建プロジェクト",
+  href: crowdfundingProjects[2].href,
+};
 
 /**
  * ファーストビュー直下のバンド。
@@ -27,6 +36,25 @@ export function HeroBelowBand() {
         {/* 信頼情報＋支援事例導線 */}
         <Reveal delay={100}>
           <div>
+            <a
+              href={headlineResult.href}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label={`${headlineResult.project}のREADYFORプロジェクトページを見る（外部サイト）`}
+              className="group mb-7 block rounded-brand border border-aka/20 bg-kinari/60 px-6 py-6 transition-colors hover:border-aka md:px-8"
+            >
+              <span className="block text-xs font-semibold tracking-widest text-aka">{headlineResult.eyebrow}</span>
+              <span className="mt-2 block font-serif text-5xl font-semibold leading-none text-aka md:text-6xl">
+                {headlineResult.value}
+              </span>
+              <span className="mt-3 block text-sm font-semibold text-sumi">{headlineResult.label}</span>
+              <span className="mt-0.5 block text-xs text-sumi-soft">{headlineResult.project}</span>
+              <span className="mt-3 inline-flex items-center gap-1.5 text-xs font-semibold text-aka">
+                READYFORのプロジェクトページを見る
+                <span aria-hidden className="transition-transform duration-300 group-hover:translate-x-0.5">↗</span>
+              </span>
+            </a>
+
             <ul className="space-y-3.5">
               {trustPoints.map((t) => (
                 <li key={t.label} className="flex items-start gap-3">
